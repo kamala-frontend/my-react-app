@@ -65,6 +65,8 @@ This project is built using React.js
 -useState
 -useEffect
 
+## Authour
+kamala B
 
 
 ### Advanced Configuration
